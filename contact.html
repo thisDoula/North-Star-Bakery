@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Star Bakery | Contact and Pre-Orders</title>
+</head>
+<body>
+    <header>
+        <h1>Contact North Star Bakery</h1>
+        <p>Ask a question or tell us what you would like to pre-order.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="about.html">About the Bakery</a></li>
+            <li><a href="contact.html">Contact and Pre-Orders</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Send an Inquiry or Pre-Order Request</h2>
+            <p>Complete the form below. A bakery team member can follow up to confirm availability,
+            final pricing, and pickup arrangements. Submitting this demonstration form does not
+            place or guarantee an order.</p>
+
+            <form action="#" method="get">
+                <fieldset>
+                    <legend>Your contact information</legend>
+
+                    <p>
+                        <label for="customer-name">Full name:</label>
+                        <input type="text" id="customer-name" name="customer_name"
+                               autocomplete="name" required minlength="2">
+                    </p>
+
+                    <p>
+                        <label for="customer-email">Email address:</label>
+                        <input type="email" id="customer-email" name="customer_email"
+                               autocomplete="email" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Request details</legend>
+
+                    <p>
+                        <label for="pickup-date">Preferred pickup date:</label>
+                        <input type="date" id="pickup-date" name="pickup_date" required>
+                    </p>
+
+                    <p>Request type:</p>
+                    <p>
+                        <input type="radio" id="preorder" name="request_type"
+                               value="pre-order" required>
+                        <label for="preorder">Pre-order</label>
+                    </p>
+                    <p>
+                        <input type="radio" id="question" name="request_type" value="general-question">
+                        <label for="question">General question</label>
+                    </p>
+
+                    <p>
+                        <label for="item-details">Items, quantities, and any event details:</label>
+                        <textarea id="item-details" name="item_details" rows="5" cols="40"
+                                  required minlength="5"
+                                  placeholder="Example: two loaves of bread and a birthday cake for 12 people"></textarea>
+                    </p>
+
+                    <p>
+                        <label for="allergy-notes">Allergy or dietary notes (optional):</label>
+                        <textarea id="allergy-notes" name="allergy_notes" rows="3" cols="40"
+                                  placeholder="List any allergies or dietary concerns"></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Send Request</button>
+                    <button type="reset">Clear Form</button>
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>Location and Hours</h2>
+            <address>
+                North Star Bakery<br>
+                123 Main Street<br>
+                [Town, State ZIP — replace with confirmed address]
+            </address>
+            <p><strong>Hours:</strong> Monday–Friday, 7 a.m.–6 p.m.; Saturday–Sunday, 8 a.m.–3 p.m.
+            (draft hours; confirm with the client before publishing).</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 North Star Bakery.</p>
+        <p><a href="index.html">Return to the home page</a></p>
+    </footer>
+</body>
+</html>
